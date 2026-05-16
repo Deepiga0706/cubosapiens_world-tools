@@ -178,12 +178,7 @@ const handleShare = async () => {
         {/* ── MOBILE DROPDOWN MENU ── */}
         {menuOpen && (
           <div className="header-dropdown" ref={menuRef}>
-           <button
-  className="dropdown-promo-btn"
-  onClick={handleShare}
->
-  <i className="fa-solid fa-share-nodes"></i> Share Website
-</button>
+           
 
             {/* Nav links */}
             <div className="dropdown-section">
@@ -202,6 +197,16 @@ const handleShare = async () => {
                     )}
                   </Link>
                 ))}
+                <button
+  className="dropdown-link"
+  onClick={handleShare}
+>
+  <span className="dropdown-link-icon">
+    <i className="fa-solid fa-share-nodes"></i>
+  </span>
+
+  <span>Share</span>
+</button>
               </div>
             </div>
 
